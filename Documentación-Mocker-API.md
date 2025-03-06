@@ -1,12 +1,10 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body>
-<hr>
-<h1>📄 Documentación de la API - <strong>Mocker</strong></h1>
 
 <hr>
-<h2>📂 Endpoints</h2>
-<h3>🎛️ Schemas (<code inline="">/api/v1/schema</code>)</h3>
+<h2>Endpoints</h2>
+<h3>Schemas (<code inline="">/api/v1/schema</code>)</h3>
 <h4>Obtener lista de schemas</h4>
 <ul>
 <li><strong>GET</strong> <code inline="">/api/v1/schema</code></li>
@@ -111,7 +109,7 @@
 <li><strong>DELETE</strong> <code inline="">/api/v1/schema/:id</code></li>
 </ul>
 <hr>
-<h3>🛠️ Simulations (<code inline="">/api/v1/simulation</code>)</h3>
+<h3>Simulations (<code inline="">/api/v1/simulation</code>)</h3>
 <h4>Obtener todas las simulaciones</h4>
 <ul>
 <li><strong>GET</strong> <code inline="">/api/v1/simulation</code></li>
@@ -143,7 +141,7 @@
 <li><strong>Headers</strong>: <code inline="">Accept: text/event-stream</code></li>
 </ul>
 <hr>
-<h2>⚠️ Códigos de respuesta comunes</h2>
+<h2>Códigos de respuesta comunes</h2>
 
 Código | Descripción
 -- | --
@@ -153,7 +151,7 @@ Código | Descripción
 
 
 <hr>
-<h2>🧰 Notas adicionales</h2>
+<h2>Notas adicionales</h2>
 <ul>
 <li>Para los endpoints tipo stream, asegúrate de manejar correctamente los eventos SSE (Server-Sent Events).</li>
 <li>Los valores <code inline="">&lt;string&gt;</code>, <code inline="">&lt;integer&gt;</code>, etc., deben ser reemplazados por datos reales según el contexto de uso.</li>
