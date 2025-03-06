@@ -5,10 +5,23 @@ Este documento describe el DSL (Domain Specific Language) utilizado para crear s
 El archivo YAML tiene la siguiente estructura básica:
 
 ```yaml
-name: Test
-protocols: 
+name: <Nombre de la simulación>
+
+protocols:
+  - type: <mqtt/amqp>
+    ...configuración específica...
+
 sampler:
+  type: sequential
+  steps:
+    - type: <step/burst/delay/...>
+      ...parámetros...
+
 generators:
+  - type: <timestamp/boolean/random_integer/...>
+    name: <Nombre del generador>
+    ...parámetros...
+
 ```
 
 ### 1. **Protocolos**
