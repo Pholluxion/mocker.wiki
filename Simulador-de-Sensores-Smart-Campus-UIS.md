@@ -2,7 +2,6 @@
 <body>
 <!--StartFragment--><html><head></head><body>
 <hr>
-<h1>🚀 Introducción al Software de Simulación de Sensores</h1>
 <p>Bienvenido a la documentación oficial del <strong>Simulador de Sensores Smart Campus UIS</strong>, una solución diseñada para facilitar la generación, emulación y transmisión de datos sintéticos desde sensores virtuales, ideal para pruebas, validación de sistemas IoT y desarrollo de aplicaciones basadas en eventos.</p>
 <p>Este software nace con el objetivo de replicar de manera flexible y precisa el comportamiento de sensores reales dentro de entornos controlados, permitiendo a desarrolladores, investigadores y equipos técnicos simular escenarios complejos sin necesidad de desplegar hardware físico. A través de archivos YAML altamente configurables, es posible definir con exactitud las características de cada simulación, incluyendo:</p>
 <p>✅ <strong>Protocolos de comunicación</strong> como MQTT y AMQP, para enviar datos simulados a servidores, aplicaciones o plataformas de monitoreo.<br>
