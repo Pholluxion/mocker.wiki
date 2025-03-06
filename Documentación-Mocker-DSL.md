@@ -97,7 +97,7 @@ Los generadores definen cómo se generarán los datos que se enviarán a través
 ---
 
 
-## **1. Protocolo MQTT (Message Queuing Telemetry Transport)**
+## **Protocolo MQTT (Message Queuing Telemetry Transport)**
 
 ### **Configuración YAML**:
 ```yaml
@@ -120,7 +120,7 @@ protocols:
 
 ---
 
-## **2. Protocolo AMQP (Advanced Message Queuing Protocol)**
+## **Protocolo AMQP (Advanced Message Queuing Protocol)**
 
 ### **Configuración YAML**:
 ```yaml
