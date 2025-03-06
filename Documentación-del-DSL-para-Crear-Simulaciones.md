@@ -1,5 +1,3 @@
-# Documentación del DSL para Crear Simulaciones
-
 Este documento describe el DSL (Domain Specific Language) utilizado para crear simulaciones. El DSL está basado en YAML y permite definir protocolos, generadores de datos y muestreadores para simular diferentes escenarios.
 
 ## Estructura del Archivo YAML
