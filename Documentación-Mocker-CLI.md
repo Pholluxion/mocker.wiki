@@ -95,7 +95,7 @@ mocker schema delete --id <schemaId>
 ```
 
 #### `schema template`
-Establece una plantilla de esquema desde un archivo txt.
+Establece una plantilla de esquema desde un archivo de texto.
 
 ```sh
 Usage: mocker schema template [-hV] -f=<path> -i=<id>
