@@ -1,7 +1,32 @@
 ## Introducción
 Mocker CLI es una herramienta de línea de comandos diseñada para la gestión de simulaciones y esquemas. Permite administrar simulaciones y definir esquemas de datos de manera sencilla y eficiente.
 
-## Instalación
+## Definir Variables de Entorno: `MOCKER_HOST` y `MOCKER_PORT`
+
+## Windows
+
+#### **CMD:**
+```cmd
+set MOCKER_HOST=localhost
+set MOCKER_PORT=8090
+```
+
+#### **PowerShell:**
+```powershell
+$env:MOCKER_HOST="localhost"
+$env:MOCKER_PORT="8090"
+```
+
+## Linux y macOS
+
+```bash
+export MOCKER_HOST=localhost
+export MOCKER_PORT=8090
+```
+
+
+
+## Verificación
 Para verificar la instalación de Mocker CLI, ejecute el siguiente comando:
 ```sh
 $ mocker --version
