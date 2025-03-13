@@ -2,7 +2,7 @@
 Mocker CLI es una herramienta de línea de comandos diseñada para la gestión de simulaciones y esquemas. Permite administrar simulaciones y definir esquemas de datos de manera sencilla y eficiente.
 
 ## Instalación
-Para instalar Mocker CLI, asegúrese de tener un entorno compatible y ejecute el siguiente comando:
+Para verificar la instalación de Mocker CLI, ejecute el siguiente comando:
 ```sh
 $ mocker --version
 
