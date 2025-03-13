@@ -223,12 +223,12 @@ mocker simulation kill --id <schemaId>
 
 3. **Crear una simulación**
    ```sh
-   mocker sim create --id <schemaId>
+   mocker simulation create --id <schemaId>
    ```
 
 4. **Listar todas las simulaciones**
    ```sh
-   mocker sim list
+   mocker simulation list
    ```
 
 5. **Ejecutar una simulación**
