@@ -1,5 +1,3 @@
-# Ejemplo de configuración para **Smart Campus UIS**
-
 Este es un ejemplo de configuración en YAML para la simulación de sensores en la plataforma **Smart Campus UIS**
 
 ```yaml
