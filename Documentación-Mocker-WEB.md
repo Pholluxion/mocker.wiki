@@ -1,5 +1,3 @@
-# MOCKER WEB  
-
 ## 📌 Guía de Uso  
 
 Esta sección detalla las instrucciones básicas para utilizar **MOCKER WEB**.  
