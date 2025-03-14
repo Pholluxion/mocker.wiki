@@ -43,7 +43,7 @@ Para hacerlo, simplemente presiona el botón **Subir Template** y selecciona el 
 | **Acción**             | **Descripción**                                                                  | **Imagen**  |
 |------------------------|----------------------------------------------------------------------------------|------------|
 | **Subir Template**     | Permite subir un archivo **.txt** que define cómo se presentarán los logs.      | ![Botón Template](https://drive.google.com/uc?export=view&id=1sDy0tXVMMskgNFR9Rq0XHV1IcbJDXtEI) |
-| **Iniciar Simulación** | Inicia la simulación. Una vez activada,este botón desaparecerá. | ![Botón Play](https://drive.google.com/uc?export=view&id=103Rz_slkfCWtW8jwBMFRhsch2PzZSky4) |
+| **Iniciar Simulación** | Inicia la simulación. Una vez activada, este botón desaparecerá. | ![Botón Play](https://drive.google.com/uc?export=view&id=103Rz_slkfCWtW8jwBMFRhsch2PzZSky4) |
 | **Eliminar Esquema**   | Elimina el esquema de la lista.                                                  | ![Botón Eliminar](https://drive.google.com/uc?export=view&id=1huo6nD3r9hUt2ITen_zKlfb9yrfmc-pL) |
 
 ---
