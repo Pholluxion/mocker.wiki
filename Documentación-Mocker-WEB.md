@@ -91,13 +91,13 @@ La vista de Logs proporciona acceso en tiempo real a los registros de la simulac
 
 ## 📝 Notas Importantes  
 
-⚠️ **Persistencia de Simulaciones:**  
+🔄 **Persistencia de Simulaciones:**  
 Cuando subes un esquema y lo simulas, puedes dirigirte a la vista de **Simulaciones**, donde aparecerá la ejecución en curso. Sin embargo, si vuelves a la vista de **Esquemas** y eliminas el esquema, **este desaparecerá de la lista, pero la simulación continuará mostrándose en la vista de Simulaciones**.  
 
 ⚠️ **Relación entre Esquemas y Simulaciones:**  
 Si eliminas una simulación desde la vista de **Simulaciones**, puedes volver a ejecutarla desde la vista de **Esquemas**, siempre que el esquema original no haya sido eliminado.  
 
-⚠️ **Consejo de Gestión:**  
+🛠️ **Consejo de Gestión:**  
 Si deseas mantener un control estricto sobre las simulaciones activas, asegúrate de eliminar tanto el **esquema** como su **simulación asociada** para evitar confusiones en el monitoreo del sistema.  
 
 ---
