@@ -1,87 +1,103 @@
-# MOCKER WEB
+# MOCKER WEB  
 
-MOCKER WEB es una plataforma diseñada para que desarrolladores, ingenieros y equipos de investigación puedan configurar, gestionar y monitorear simulaciones de sensores a través de una interfaz intuitiva. La herramienta optimiza la validación y prueba en proyectos IoT, facilitando la innovación y maximizando la eficiencia en el desarrollo.
+## 📌 Guía de Uso  
 
-## Guía de Uso
+Esta sección detalla las instrucciones básicas para utilizar **MOCKER WEB**.  
 
-Esta sección detalla las instrucciones básicas para utilizar MOCKER WEB.
+---
 
-### Vista de Esquemas
+## 🖥️ Vista de Esquemas  
 
-1. **Acceder a la Vista de Esquemas**  
-   Dirígete a la sección **Esquemas**. Si no se ha cargado ningún esquema, la tabla mostrará el mensaje _“No hay esquemas...”_.
+### 1️⃣ Acceder a la Vista de Esquemas  
+Dirígete a la sección **Esquemas**. Si no se ha cargado ningún esquema, la tabla mostrará el mensaje _“No hay esquemas...”_.  
 
-   <div align="center">
-     <img src="https://drive.google.com/uc?export=view&id=19Rib7WSOoVBenNqUjIvvcT9n_UO9brI4" alt="Vista Esquemas (main)" style="max-width: 100%; display: block; margin: 1rem auto;">
-   </div>
+![Vista Esquemas](https://drive.google.com/uc?export=view&id=1Rk0j7UJWl9XS4ZtJzCVAydXcI04d-zvr)  
 
-2. **Subir un Esquema**  
-   Sigue estos pasos:
-   1. Presiona el botón **Subir esquema**.
-   2. Selecciona el archivo `.yaml` que define la simulación.
-   3. Haz clic en **Abrir** para cargar el archivo.
+---
 
-   <div align="center">
-     <img src="https://drive.google.com/uc?export=view&id=1E4miklD9tOcwWhv31S9ar3Y5lwok06rW" alt="Subir Esquema" style="max-width: 100%; display: block; margin: 1rem auto;">
-   </div>
+### 2️⃣ Subir un Esquema  
+Sigue estos pasos:  
 
-3. **Visualizar el Nuevo Esquema**  
-   Una vez confirmada la carga, la aplicación notificará que el esquema se ha cargado correctamente y se mostrará en la tabla junto con su ID y Nombre.
+1) **Presiona el botón** Subir esquema.  
+2) **Selecciona el archivo** `.yaml` que define la simulación.  
+3) **Haz clic en** Abrir para cargar el archivo.  
 
-   <div align="center">
-     <img src="https://drive.google.com/uc?export=view&id=1s-N-AEc3HSkrwoTOSjjob4AiQazbtXxU" alt="Carga del Esquema" style="max-width: 100%; display: block; margin: 1rem auto;">
-   </div>
+![Subir Esquema](https://drive.google.com/uc?export=view&id=1E4miklD9tOcwWhv31S9ar3Y5lwok06rW)  
 
-  **Acciones Disponibles**  
+---
 
-   <div align="center">
+### 3️⃣ Visualizar el Nuevo Esquema  
+Una vez confirmada la carga, la aplicación notificará que el esquema se ha cargado correctamente y se mostrará en la tabla junto con su **ID y Nombre**.  
 
-   | **Acción**             | **Descripción**                                                                                          | **Imagen**                                                                                                                                              |
-   | ---------------------- | -------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-   | **Subir Template**     | Permite subir un archivo **.txt** que define cómo se presentarán los logs de la simulación.                | ![Botón Template](https://drive.google.com/uc?export=view&id=1sDy0tXVMMskgNFR9Rq0XHV1IcbJDXtEI)                                                        |
-   | **Iniciar Simulación** | Inicia la simulación. Una vez activada, este botón se reemplaza por **Pausar**.                           | ![Botón Play](https://drive.google.com/uc?export=view&id=103Rz_slkfCWtW8jwBMFRhsch2PzZSky4)                                                           |
-   | **Eliminar Esquema**   | Elimina el esquema de la lista.                                                                          | ![Botón Eliminar](https://drive.google.com/uc?export=view&id=1huo6nD3r9hUt2ITen_zKlfb9yrfmc-pL)                                                        |
+![Carga del Esquema](https://drive.google.com/uc?export=view&id=1ej3mhcIWUIMHsaTmBCGlWpyhGzTdp9gR)  
 
-   </div>
+---
 
-4. Tras iniciar la simulación, podrás navegar a las vistas de **Simulaciones** (Gestión y Monitoreo) para supervisar el proceso.
+### ⚠️ **Recomendación: Subir un Template**  
+Después de subir un esquema, se recomienda cargar un **template** (archivo `.txt`). Aunque esta acción es opcional, ayuda a definir cómo se presentarán los logs de la simulación, mejorando la claridad y organización de la información.  
 
+Para hacerlo, simplemente presiona el botón **Subir Template** y selecciona el archivo correspondiente.  
 
-### Vista de Simulaciones
+---
 
-En esta vista se listan todas las simulaciones derivadas de los esquemas cargados. Cada simulación muestra:
+## ✅ Acciones Disponibles  
 
-- **ID y Nombre:**  
-  Datos de identificación que facilitan la correlación con el esquema original.
-- **Estado:**  
-  Indicador del estado actual de la simulación: "En Ejecución" o "Suspendido".
+| **Acción**             | **Descripción**                                                                  | **Imagen**  |
+|------------------------|----------------------------------------------------------------------------------|------------|
+| **Subir Template**     | Permite subir un archivo **.txt** que define cómo se presentarán los logs.      | ![Botón Template](https://drive.google.com/uc?export=view&id=1sDy0tXVMMskgNFR9Rq0XHV1IcbJDXtEI) |
+| **Iniciar Simulación** | Inicia la simulación. Una vez activada, este botón se reemplaza por **Pausar**. | ![Botón Play](https://drive.google.com/uc?export=view&id=103Rz_slkfCWtW8jwBMFRhsch2PzZSky4) |
+| **Eliminar Esquema**   | Elimina el esquema de la lista.                                                  | ![Botón Eliminar](https://drive.google.com/uc?export=view&id=1huo6nD3r9hUt2ITen_zKlfb9yrfmc-pL) |
 
+---
 
-<!-- Imagen adicional debajo de la Vista de Simulaciones -->
-<div align="center" style="margin-top: 1rem;">
-  <img src="https://drive.google.com/uc?export=view&id=1E5gM6Qr9F6bm61Zharcbay1lMPXXN_98" alt="Vista de Simulaciones - Adicional" style="max-width: 100%; display: block; margin: 1rem auto;">
-</div>
+### 4️⃣ Navegar a la Vista de Simulaciones  
+Tras iniciar la simulación, podrás navegar a la sección **Simulaciones** para supervisar el proceso en tiempo real.  
 
+---
 
-  **Acciones Disponibles**  
+## 📊 Vista de Simulaciones  
 
-<div align="center">
+En esta vista se listan todas las simulaciones derivadas de los esquemas cargados. Cada simulación muestra:  
 
-| **Acción**                | **Descripción**                                                                                              | **Imagen**                                                                                                                                                    |
-| ------------------------- | ------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Iniciar Simulación**    | Botón para comenzar la simulación (al iniciar, se muestra el botón **Pausar** en la misma ubicación).          | ![Botón Play](https://drive.google.com/uc?export=view&id=103Rz_slkfCWtW8jwBMFRhsch2PzZSky4)                                                                     |
-| **Pausar Simulación**     | Permite suspender temporalmente la simulación.                                                               | ![Botón Pausa](https://drive.google.com/uc?export=view&id=1Afm4mckRS16deLI4qa0Gd6vg6oGL0-O_)                                                                    |
-| **Eliminar Simulación**   | Opción para eliminar la simulación de la lista.                                                              | ![Botón Eliminar](https://drive.google.com/uc?export=view&id=1huo6nD3r9hUt2ITen_zKlfb9yrfmc-pL)                                                                    |
+- **ID y Nombre:** Datos de identificación que facilitan la correlación con el esquema original.  
+- **Estado:** Indicador del estado actual de la simulación: _“En Ejecución”_ o _“Suspendido”_.  
 
-</div>
+![Vista de Simulaciones](https://drive.google.com/uc?export=view&id=1E5gM6Qr9F6bm61Zharcbay1lMPXXN_98)  
 
-5. Además, al hacer clic en el ID, nombre o estado (cualquier parte de la fila excepto las acciones) se accederá a la vista de logs detallados de la simulación.
+---
 
+## 🚀 Acciones Disponibles  
 
-### Vista de Logs
+| **Acción**                | **Descripción**                                                           | **Imagen**  |
+|--------------------------|---------------------------------------------------------------------------|------------|
+| **Iniciar Simulación**   | Botón para comenzar la simulación (al iniciar, se muestra **Pausar**).  | ![Botón Play](https://drive.google.com/uc?export=view&id=103Rz_slkfCWtW8jwBMFRhsch2PzZSky4) |
+| **Pausar Simulación**    | Permite suspender temporalmente la simulación.                         | ![Botón Pausa](https://drive.google.com/uc?export=view&id=1Afm4mckRS16deLI4qa0Gd6vg6oGL0-O_) |
+| **Eliminar Simulación**  | Opción para eliminar la simulación de la lista.                        | ![Botón Eliminar](https://drive.google.com/uc?export=view&id=1huo6nD3r9hUt2ITen_zKlfb9yrfmc-pL) |
 
-La vista de Logs proporciona acceso en tiempo real a los registros de la simulación para un análisis detallado del comportamiento del sistema. Desde esta vista también es posible pausar, iniciar o eliminar la simulación.
+---
 
-<div align="center">
-  <img src="https://drive.google.com/uc?export=view&id=1cuSyTF8AamJfYV5OoiRRR77z5_a8CVMd" alt="Logs" style="max-width: 100%; display: block; margin: 1rem auto;">
-</div>
+### 5️⃣ Acceder a los Logs  
+Al hacer clic en el **ID, nombre o estado** (cualquier parte de la fila excepto las acciones), se abrirá la vista de logs detallados de la simulación.  
+
+---
+
+## 📜 Vista de Logs  
+
+La vista de Logs proporciona acceso en tiempo real a los registros de la simulación para un análisis detallado del comportamiento del sistema. Desde esta vista también es posible pausar, iniciar o eliminar la simulación.  
+
+![Logs](https://drive.google.com/uc?export=view&id=1CHKgVfiqgXJ5jvRNew3xQJR4CqOaDc69)  
+
+---
+
+## 📝 Notas Importantes  
+
+⚠️ **Persistencia de Simulaciones:**  
+Cuando subes un esquema y lo simulas, puedes dirigirte a la vista de **Simulaciones**, donde aparecerá la ejecución en curso. Sin embargo, si vuelves a la vista de **Esquemas** y eliminas el esquema, **este desaparecerá de la lista, pero la simulación continuará mostrándose en la vista de Simulaciones**.  
+
+⚠️ **Relación entre Esquemas y Simulaciones:**  
+Si eliminas una simulación desde la vista de **Simulaciones**, puedes volver a ejecutarla desde la vista de **Esquemas**, siempre que el esquema original no haya sido eliminado.  
+
+⚠️ **Consejo de Gestión:**  
+Si deseas mantener un control estricto sobre las simulaciones activas, asegúrate de eliminar tanto el **esquema** como su **simulación asociada** para evitar confusiones en el monitoreo del sistema.  
+
+---
