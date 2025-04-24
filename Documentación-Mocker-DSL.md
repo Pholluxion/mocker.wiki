@@ -247,7 +247,30 @@ protocols:
      ```yaml
      - type: timestamp
        name: TimestampGenerator
+       format: "yyyy-MM-dd HH:mm:ss"
      ```
+---
+
+Formato| Ejemplo formateado 
+-- | -- |
+ISO_DATE | 2025-04-24+00:00 
+ISO_DATE_TIME | 2025-04-24T15:00:00.123 
+ISO_LOCAL_DATE | 2025-04-24 
+ISO_LOCAL_DATE_TIME | 2025-04-24T15:00:00.123 
+ISO_OFFSET_DATE | 2025-04-24+02:00 
+ISO_OFFSET_DATE_TIME | 2025-04-24T15:00:00.123+02:00 
+ISO_TIME | 15:00:00.123+00:00 
+ISO_LOCAL_TIME | 15:00:00.123 
+ISO_ZONED_DATE_TIME | 2025-04-24T15:00:00.123+02:00[Europe/Paris] 
+ISO_INSTANT | 2025-04-24T13:00:00Z 
+ISO_ORDINAL_DATE | 2025-114 (día 114 del año 2025) 
+ISO_WEEK_DATE | 2025-W17-4 (semana 17, jueves) 
+ISO_OFFSET_TIME | 15:00:00.123+02:00 
+BASIC_ISO_DATE | 20250424 
+RFC_1123_DATE_TIME | Thu, 24 Apr 2025 15:00:00 GMT 
+
+
+---
 
 ### 2. **`boolean`**
    - **Descripción**: Genera un valor booleano con una probabilidad específica.
