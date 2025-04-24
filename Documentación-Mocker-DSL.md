@@ -435,4 +435,29 @@ RFC_1123_DATE_TIME | Thu, 24 Apr 2025 15:00:00 GMT
          - 0.2
      ```
 
----
+
+### 16. **`double_list  `**
+**Descripción:** Genera valores numéricos decimales a partir de una lista predefinida. Puede recorrer los valores en orden secuencial o de forma aleatoria.
+
+**Caso de Uso:** Simular una ruta GPS donde la longitud cambia gradualmente en una secuencia fija.
+
+**Ejemplo:** Un generador que simula una serie de posiciones longitudinales:
+
+```yaml
+- type: double_list
+  name: Longitude
+  sampling: sequential
+  values:
+    - 30.0
+    - 30.1
+    - 30.2
+    - 30.3
+    - 30.4
+    - 30.5
+    - 30.6
+    - 30.7
+    - 30.8
+    - 30.9
+    - 30.10
+```
+
