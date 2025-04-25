@@ -54,7 +54,7 @@ Los protocolos definen cómo se enviarán los datos generados. Actualmente, se s
 
 ### 2. **Sampler (Muestreador)**
 
-El muestreador define cómo se generarán y enviarán los datos. Puede ser de tipo `sequential` y contiene una lista de pasos que se ejecutarán en orden.
+Este componente permite determinar el ritmo y la forma en que se generan las muestras, adaptándose a los requisitos específicos de cada escenario. Con este enfoque, el sistema puede controlar de manera precisa el intervalo de tiempo entre muestras de las simulaciones. 
 
 #### Tipos de Pasos
 
@@ -72,7 +72,7 @@ El muestreador define cómo se generarán y enviarán los datos. Puede ser de ti
 
 ### 3. **Generadores**
 
-Los generadores definen cómo se generarán los datos que se enviarán a través de los protocolos.
+Este componente es responsable de crear datos que imitan el comportamiento de sensores reales. Estos pueden generar valores booleanos, numéricos, cadenas de texto o seguir distribuciones estadísticas específica, permitiendo ajustar parámetros como media o probabilidad de ocurrencia.
 
 #### Tipos de Generadores
 
