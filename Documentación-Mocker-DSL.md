@@ -51,6 +51,7 @@ Los protocolos definen cómo se enviarán los datos generados. Actualmente, se s
 | `password`   | Contraseña para autenticación.                  | `guest`              |
 | `exchange`   | Nombre del exchange AMQP.                       | `simulation_exchange` |
 | `routingKey` | Clave de enrutamiento para los mensajes.        | `simulation.key`     |
+| `exchangeType` | Tipo del exchange AMQP.              | `fanout, direct, topic, headers`     |
 
 ### 2. **Sampler (Muestreador)**
 
@@ -67,7 +68,7 @@ Este componente permite determinar el ritmo y la forma en que se generan las mue
 | `random`         | `min`, `max`              | Introduce un retardo aleatorio entre mensajes.                              | `min: 100`, `max: 1000`     |
 | `loop`           | `delay`                   | Repite el paso anterior un número indefinido de veces.                      | `delay: 300`                |
 | `pulse`          | `pulse`, `idle`           | Envía mensajes en pulsos.                                                   | `pulse: 5000`, `idle: 100`  |
-| `traffic-spike`  | `normal`, `spike`, `duration` | Simula un pico de tráfico.                                               | `normal: 10000`, `spike: 1000`, `duration: 50000` |
+| `traffic-spike`  | `normalDuration`, `normalInterval`, `spikeDuration`, `spikeInterval` | Simula un pico de tráfico.                                               | `normalDuration: 10000`, `normalInterval: 1000`, `spikeDuration: 5000`, `spikeInterval: 200`, |
 | `window`         | `active`, `inactive`, `interval` | Define una ventana de actividad e inactividad.                          | `active: 1000`, `inactive: 5000`, `interval: 200` |
 
 ### 3. **Generadores**
@@ -138,9 +139,9 @@ protocols:
 - **host**: Dirección del servidor AMQP.
 - **port**: Puerto del servidor (por defecto: 5672).
 - **username** y **password**: Credenciales de autenticación.
-- **exchange**: Nombre del intercambio (direct, fanout, topic, headers).
+- **exchange**: Nombre del intercambio
 - **routingKey**: Clave de enrutamiento para los mensajes.
-
+- **exchangeType**: Tipo del intercambio (direct, fanout, topic, headers).
 ---
 
 
@@ -220,9 +221,10 @@ protocols:
      - **Ejemplo**: Un sistema que normalmente envía datos cada 10 segundos, pero durante 30 segundos envía datos cada 100 ms.
      ```yaml
      - type: traffic-spike
-       normal: 10000
-       spike: 100
-       duration: 30000
+       normalDuration: 5000
+       normalInterval: 1000
+       spikeDuration: 1000
+       spikeInterval: 100
      ```
 
 ### 9. **`window`**
